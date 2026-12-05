@@ -30,7 +30,7 @@ jobs:
           test -n "${CF_API_TOKEN}"
           version=$(sed -n 's/^## Version:[[:space:]]*//p' QFXTalents/QFXTalents.toc | head -n 1 | tr -d '\r')
           test "${GITHUB_REF_NAME}" = "${version}"
-          grep -q '^## Interface:.*120105' QFXTalents/QFXTalents.toc
+          grep -Eq '^## Interface:[[:space:]]*([0-9]+,[[:space:]]*)*120107([[:space:]]*,|[[:space:]]*$)' QFXTalents/QFXTalents.toc
           grep -qx '## X-Curse-Project-ID: 1699924' QFXTalents/QFXTalents.toc
           echo "version=${version}" >> "${GITHUB_OUTPUT}"
 

@@ -20,7 +20,7 @@ personal loadout list.
 
 ## Requirements
 
-- World of Warcraft Retail (Interface 120007, 120100)
+- World of Warcraft Retail (Interface 120007, 120100, 120105, 120107)
 - The `QFXTalentData` data addon and its per-content data packages
 
 ## Contents

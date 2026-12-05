@@ -1,4 +1,9 @@
-# QFXTalents 0.9.4
+# QFXTalents 0.9.5
+
+## 0.9.5 支持 WoW 12.1.7
+
+- 支持正式服 12.1.7（Interface 120107）。
+- 继续使用暴雪原生天赋方案导入和 QFXTalentData API V2。
 
 ## 0.9.4 更新记录补全
 

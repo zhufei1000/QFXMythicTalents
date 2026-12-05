@@ -1,5 +1,10 @@
 # QFXTalents
 
+## 0.9.5
+
+- Support World of Warcraft Retail 12.1.7 (Interface 120107).
+- Continue using Blizzard's native talent loadout importer and QFXTalentData API V2.
+
 ## 0.9.4
 
 - Complete the 0.9.2 and 0.9.3 update notes and group them by actual release content.
